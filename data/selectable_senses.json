@@ -570,7 +570,7 @@
         "OFE": 15
       },
       "icon": "images/sense_icons/ep_first/OFE.png",
-      "enabled": false,
+      "enabled": true,
       "source": "DB内の登録済みセンス",
       "linkEffects": {
         "OFE": [
@@ -589,7 +589,7 @@
         "SPD": 15
       },
       "icon": "images/sense_icons/ep_first/SPD.png",
-      "enabled": false,
+      "enabled": true,
       "source": "DB内の登録済みセンス",
       "linkEffects": {
         "SPD": [
@@ -608,7 +608,7 @@
         "POW": 15
       },
       "icon": "images/sense_icons/ep_first/POW.png",
-      "enabled": false,
+      "enabled": true,
       "source": "DB内の登録済みセンス",
       "linkEffects": {
         "POW": [
@@ -627,7 +627,7 @@
         "STA": 15
       },
       "icon": "images/sense_icons/ep_first/STA.png",
-      "enabled": false,
+      "enabled": true,
       "source": "DB内の登録済みセンス",
       "linkEffects": {
         "STA": [
@@ -646,7 +646,7 @@
         "TEC": 15
       },
       "icon": "images/sense_icons/ep_first/TEC.png",
-      "enabled": false,
+      "enabled": true,
       "source": "DB内の登録済みセンス",
       "linkEffects": {
         "TEC": [
@@ -665,7 +665,7 @@
         "DEF": 15
       },
       "icon": "images/sense_icons/ep_first/DEF.png",
-      "enabled": false,
+      "enabled": true,
       "source": "DB内の登録済みセンス",
       "linkEffects": {
         "DEF": [
@@ -2595,6 +2595,78 @@
       "icon": "images/sense_icons/user/1495081609af4af8ab956ce71097b8bd.png",
       "enabled": false,
       "source": "登録ツールで追加"
+    },
+    {
+      "id": "sense-2d546fb7876b6536",
+      "customEpOptions": [],
+      "type": "ボーナスセンス",
+      "name": "パススキル強化A",
+      "description": "パス系のAスペシャルスキルを強化し、EP獲得量が25%アップ",
+      "effects": {},
+      "linkEffects": {},
+      "icon": "images/sense_icons/reference/pass_skill.png",
+      "enabled": true,
+      "source": "登録ツールで追加"
+    },
+    {
+      "id": "sense-922bbe904beed8fb",
+      "customEpOptions": [],
+      "type": "ボーナスセンス",
+      "name": "パススキル強化A+",
+      "description": "パス系のAスペシャルスキルを強化し、EP獲得量が25/30/35%アップ",
+      "effects": {},
+      "linkEffects": {},
+      "icon": "images/sense_icons/reference/pass_skill.png",
+      "enabled": true,
+      "source": "登録ツールで追加"
+    },
+    {
+      "id": "sense-9baecdfe66747f99",
+      "customEpOptions": [],
+      "type": "ボーナスセンス",
+      "name": "ドリブルスキル強化A",
+      "description": "ドリブル系のAスペシャルスキルを強化し、EP獲得量が25%アップ",
+      "effects": {},
+      "linkEffects": {},
+      "icon": "images/sense_icons/reference/dribble.png",
+      "enabled": true,
+      "source": "登録ツールで追加"
+    },
+    {
+      "id": "sense-1b385425048efd0d",
+      "customEpOptions": [],
+      "type": "ボーナスセンス",
+      "name": "ドリブルスキル強化A+",
+      "description": "ドリブル系のAスペシャルスキルを強化し、EP獲得量が25/30/35%アップ",
+      "effects": {},
+      "linkEffects": {},
+      "icon": "images/sense_icons/reference/dribble.png",
+      "enabled": true,
+      "source": "登録ツールで追加"
+    },
+    {
+      "id": "sense-eb16a2cdb4749443",
+      "customEpOptions": [],
+      "type": "ボーナスセンス",
+      "name": "ポジションスキル強化A",
+      "description": "ポジション系のAスペシャルスキルを強化し、EP獲得量が25%アップ",
+      "effects": {},
+      "linkEffects": {},
+      "icon": "images/sense_icons/reference/position.png",
+      "enabled": true,
+      "source": "登録ツールで追加"
+    },
+    {
+      "id": "sense-83e49204d16d6969",
+      "customEpOptions": [],
+      "type": "ボーナスセンス",
+      "name": "ポジションスキル強化A+",
+      "description": "ポジション系のAスペシャルスキルを強化し、EP獲得量が25/30/35%アップ",
+      "effects": {},
+      "linkEffects": {},
+      "icon": "images/sense_icons/reference/position.png",
+      "enabled": true,
+      "source": "登録ツールで追加"
     }
   ],
   "deletedIds": [
@@ -2639,7 +2711,6 @@
     "asset-f240233c85552073",
     "asset-f50880939816e7e5",
     "sense-0ef2028ce669d49c",
-    "sense-2d546fb7876b6536",
     "sense-2f8a0d72a39cfbda",
     "sense-38ce25255da2ed58",
     "sense-5a1e098a5c583445",
@@ -2652,7 +2723,6 @@
     "sense-f5005f4c95c5f880"
   ],
   "deletedSenses": [
-    "ボーナスセンス|パススキル強化A",
     "付与センス|EP5%アップ",
     "付与センス|LevainCUP・スタミナ15%アップ+ ディフェンス5％アップ",
     "付与センス|ディフェンス5％アップ",

@@ -90,7 +90,13 @@
     "カスタムセンス|ブラインダー": "images/sense_icons/custom/blinder.png",
     "カスタムセンス|ミドルシューター": "images/sense_icons/custom/middle_shooter.png",
     "カスタムセンス|ワンタッチゴーラー": "images/sense_icons/custom/one_touch_goaler.png",
-    "カスタムセンス|ゲームメイカー": "images/sense_icons/user/1495081609af4af8ab956ce71097b8bd.png"
+    "カスタムセンス|ゲームメイカー": "images/sense_icons/user/1495081609af4af8ab956ce71097b8bd.png",
+    "ボーナスセンス|パススキル強化A": "images/sense_icons/reference/pass_skill.png",
+    "ボーナスセンス|パススキル強化A+": "images/sense_icons/reference/pass_skill.png",
+    "ボーナスセンス|ドリブルスキル強化A": "images/sense_icons/reference/dribble.png",
+    "ボーナスセンス|ドリブルスキル強化A+": "images/sense_icons/reference/dribble.png",
+    "ボーナスセンス|ポジションスキル強化A": "images/sense_icons/reference/position.png",
+    "ボーナスセンス|ポジションスキル強化A+": "images/sense_icons/reference/position.png"
   },
   "iconOrder": [
     "images/sense_icons/gold/OFE.png",
