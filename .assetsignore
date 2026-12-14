@@ -1,0 +1,20 @@
+# Fail closed: only reviewed viewer HTML, specific public JSONs and image types.
+/*
+!/index.html
+!/data/
+/data/*
+!/data/cards.json
+!/data/sense_icon_map.json
+!/data/selectable_senses.json
+!/data/selectable_additional_senses.json
+!/data/skill_ep_master.json
+!/data/club_sort_order.json
+!/data/series_sort_order.json
+!/images/
+/images/**
+!/images/**/
+!/images/**/*.webp
+!/images/**/*.png
+!/images/**/*.jpg
+!/images/**/*.jpeg
+!/images/**/*.svg
