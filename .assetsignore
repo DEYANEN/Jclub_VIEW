@@ -20,3 +20,13 @@
 !/images/**/*.jpg
 !/images/**/*.jpeg
 !/images/**/*.svg
+# JCLUB HUB reviewed brand assets
+!/brand/
+/brand/*
+!/brand/portal-logo.svg
+!/brand/ogp.png
+!/brand/favicon.ico
+!/brand/favicon.svg
+!/brand/favicon-32x32.png
+!/brand/favicon-48x48.png
+!/brand/apple-touch-icon.png
