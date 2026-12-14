@@ -1,6 +1,8 @@
 # Fail closed: only reviewed viewer HTML, specific public JSONs and image types.
 /*
 !/index.html
+!/robots.txt
+!/sitemap.xml
 !/data/
 /data/*
 !/data/cards.json
