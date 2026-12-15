@@ -2667,6 +2667,34 @@
       "icon": "images/sense_icons/reference/position.png",
       "enabled": true,
       "source": "登録ツールで追加"
+    },
+    {
+      "id": "sense-71730f4dd2c5503f",
+      "customEpOptions": [],
+      "type": "付与センス",
+      "name": "天照・攻",
+      "description": "EP獲得量が50%アップ 選手のオフェンス値が20%アップ",
+      "effects": {
+        "OFE": 20
+      },
+      "linkEffects": {},
+      "icon": "images/sense_icons/user/494e4845deb749e8876bcc985c6d8519.png",
+      "enabled": true,
+      "source": "登録ツールで追加"
+    },
+    {
+      "id": "sense-b4f41a01e4cfd00e",
+      "customEpOptions": [],
+      "type": "付与センス",
+      "name": "天照・守",
+      "description": "EP獲得量が50%アップ 選手のディフェンス値が20%アップ",
+      "effects": {
+        "DEF": 20
+      },
+      "linkEffects": {},
+      "icon": "images/sense_icons/user/09e8e220a3b04232bb7029e3677bf4b2.png",
+      "enabled": true,
+      "source": "登録ツールで追加"
     }
   ],
   "deletedIds": [

@@ -96,7 +96,9 @@
     "ボーナスセンス|ドリブルスキル強化A": "images/sense_icons/reference/dribble.png",
     "ボーナスセンス|ドリブルスキル強化A+": "images/sense_icons/reference/dribble.png",
     "ボーナスセンス|ポジションスキル強化A": "images/sense_icons/reference/position.png",
-    "ボーナスセンス|ポジションスキル強化A+": "images/sense_icons/reference/position.png"
+    "ボーナスセンス|ポジションスキル強化A+": "images/sense_icons/reference/position.png",
+    "付与センス|天照・攻": "images/sense_icons/user/494e4845deb749e8876bcc985c6d8519.png",
+    "付与センス|天照・守": "images/sense_icons/user/09e8e220a3b04232bb7029e3677bf4b2.png"
   },
   "iconOrder": [
     "images/sense_icons/gold/OFE.png",
